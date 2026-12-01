@@ -4,6 +4,9 @@
 [![bundle][bundle-src]][bundle-href]
 [![License][license-src]][license-href]
 
+> [!IMPORTANT]
+> 🚀 **Keyval is transitioning from "@webqit/keyval" to "@convergentmachines/keyval".**
+
 **Keyval** is a small key/value storage layer with a consistent API across environments and backends:
 
 * **In-memory backend** (fast, ephemeral)
